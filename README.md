@@ -89,3 +89,13 @@ Created:
 
 ## Conclusion
 This project demonstrates how exploratory data analysis can help businesses understand customer behavior, improve decision-making, and identify growth opportunities using data-driven insights.
+
+## Author
+
+Preethi Gali
+
+---
+
+## GitHub Repository
+
+https://github.com/preethigali7/Retail-EDA
